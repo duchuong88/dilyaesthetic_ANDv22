@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "902641786877",
+    "firebase_url": "https://dily-aesthetic-944e2-default-rtdb.firebaseio.com",
+    "project_id": "dily-aesthetic-944e2",
+    "storage_bucket": "dily-aesthetic-944e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902641786877:android:345d9bbd0db85780ca4394",
+        "android_client_info": {
+          "package_name": "dilyaesthetic.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4y1uTFCziRuQtlSPhzNrOyYumWVIXosQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
